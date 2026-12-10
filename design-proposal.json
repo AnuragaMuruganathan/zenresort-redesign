@@ -1,0 +1,18 @@
+{
+  "site": "zenresortbali",
+  "industry": "hotel-yoga",
+  "style": {
+    "primary": "#82 Geometric Minimalism",
+    "supporting": ["#46 Tactile / Textural"],
+    "layout": ["#62 Asymmetric Grid", "#28 Bento Editorial"],
+    "interaction": ["#73 Morphing UI", "#59 Kinetic Typography"]
+  },
+  "fonts": ["Red Hat Display"],
+  "palette": ["#1c3125", "#f3eee4"],
+  "hero": "seven-photo slideshow where each new photo opens as an expanding ripple circle taken from the logo's concentric rings; one rotating kinetic line, bottom-left",
+  "sections": ["ripple slideshow hero", "founder portrait + statement + 4px photo strip", "full-bleed film", "healer photo + retreat ledger on forest green", "four tall pillar tiles with 4px seams", "dosha trio + stacked photos", "scroll-scrubbed circular porthole opening to the dive wreck", "bento sanctuary mosaic", "B&W community split", "rotating guest quote close"],
+  "motifs": ["concentric ripple rings from the Zen logo mark, used as reveal masks and as faint static line art"],
+  "components": ["RippleSlideshow", "RippleReveal", "Porthole", "LedgerRows", "TreatmentExplorer", "ExpandingPanels", "VillaSwitcher"],
+  "header": "sticky solid ivory, logo left, eight page links, book button right",
+  "footer": "compact forest green band, logo + two link rows + contact, measured height"
+}

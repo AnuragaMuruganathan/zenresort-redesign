@@ -1,0 +1,56 @@
+{
+  "site": "zenresortbali",
+  "originalUrl": "https://zenresortbali.com/",
+  "originalDomain": "zenresortbali.com",
+  "siteType": "multi-page",
+  "industry": "hotel-yoga",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Red Hat Display (closest Google match to the outlined ZEN wordmark)",
+    "allowed": ["Red Hat Display"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#1c3125", "#f3eee4"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": true,
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#82 Geometric Minimalism",
+    "supporting": ["#46 Tactile / Textural"],
+    "layout": ["#62 Asymmetric Grid", "#28 Bento Editorial"],
+    "interaction": ["#73 Morphing UI", "#59 Kinetic Typography"]
+  },
+  "notes": [
+    "User: gaps/spacing between blocks must not exceed 5px; tile seams are 4px.",
+    "User: no play/pause buttons, no slide numbers or counters.",
+    "User: images unoptimized:true in next.config, locally resized WebP in public/img.",
+    "Sticky solid header chosen so every page and anchor lands below it with nothing under it."
+  ]
+}
